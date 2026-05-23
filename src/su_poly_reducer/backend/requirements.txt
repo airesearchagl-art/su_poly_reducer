@@ -1,0 +1,3 @@
+trimesh
+scipy
+fast-simplification
